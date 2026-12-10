@@ -20,4 +20,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Name of step
-      - run: echo "This is a step for another job"
+        run: echo "This is a step for another job"
