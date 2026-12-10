@@ -16,3 +16,8 @@ jobs:
         run: |
           ls ${{ github.workspace }}
       - run: echo "🍏 This job's status is ${{ job.status }}."
+  Another-Job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Name of step
+      - run: echo "This is a step for another job"
