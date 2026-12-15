@@ -1,5 +1,5 @@
-name: GitHub Actions Demo
-run-name: ${{ github.actor }} is testing out GitHub Actions 🚀
+name: Deploy to GitHub Pages
+run-name: ${{ github.actor }}'s attempt to deploy to GitHub Pages
 on: [push]
 jobs:
   build:
@@ -19,6 +19,8 @@ jobs:
 
       - name: Run build
         run: pnpm run build
+        env:
+          PAGES_BASE_PATH: ${{ steps.setup_pages.outputs.base_path }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
