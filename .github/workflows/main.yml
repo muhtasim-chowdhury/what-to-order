@@ -1,5 +1,5 @@
 name: Deploy to GitHub Pages
-run-name: ${{ github.actor }}'s attempt to deploy to GitHub Pages via ${{ runner.os }} runner
+run-name: ${{ github.actor }}'s attempt to deploy to GitHub Pages
 on: [push]
 permissions:
   contents: read
@@ -9,6 +9,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - run: echo ${{ runner.os }}
+
       - name: Checkout
         uses: actions/checkout@v7
 
