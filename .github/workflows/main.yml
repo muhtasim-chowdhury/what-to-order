@@ -1,5 +1,5 @@
 name: Deploy to GitHub Pages
-run-name: ${{ github.actor }}'s attempt to deploy to GitHub Pages
+run-name: ${{ github.actor }}'s attempt to deploy to GitHub Pages via ${{ runner.os }} runner
 on: [push]
 permissions:
   contents: read
